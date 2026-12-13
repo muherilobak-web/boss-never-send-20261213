@@ -4,7 +4,7 @@ import os
 
 ENTRY = (
     "My green dot doesn't mean I'm free — it means Teams hasn't caught on "
-    "that I'm in the meeting you booked to ask why my calendar looks like "
+    "that I'm in the meeting you booked to ask why my calendar reads like "
     "a hostage note."
 )
 
